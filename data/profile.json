@@ -1,0 +1,36 @@
+{
+    "name": "Tri Ilham - Electronic Engineering Technology at Politeknik Negeri Semarang",
+    "description": "An Electronics Engineering student at Politeknik Negeri Semarang with a foundational focus on hardware design, instrumentation, and IoT. Interested in applying control systems and automation to practical technical projects. Experienced in hands-on student projects, including a Water Level System, a Stair-Climbing Robot, and a Mini Radar System. Eager to continue learning and develop these skills further in future engineering projects.",
+    "profileImage": "images/Foto Tri Ilham.jpeg",
+    "email": "triilham240@gmail.com",
+    "phone": "+62 8389-6830852",
+    "socialMedia": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/notifications/?filter=all"
+        },
+        {
+            "platform": "GitHub",
+            "url": "https://triilham240-gif.github.io/portfolio-ilham/"
+        },
+        {
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/trii.lhamm?igsh=MTExMjhtcXhsMXlndw==",
+            "icon": "fab fa-instagram"
+        }
+    ],
+    "cv": {
+        "text": "Download CV",
+        "file": "docs/CV Tri Ilham.pdf",
+        "icon": "fas fa-file-pdf"
+    },
+    "skills": [
+        {"name": "IoT & Embedded System", "icon": "fas fa-microchip", "level": 85},
+        {"name": "Microsoft Office (Word & Excel)", "icon": "fas fa-file-excel", "level": 80},
+        {"name": "Penyusunan Laporan Teknis", "icon": "fas fa-file-alt", "level": 85},
+        {"name": "Pemrograman (C & Python)", "icon": "fas fa-code", "level": 75},
+        {"name": "Desain Hardware", "icon": "fas fa-tools", "level": 80},
+        {"name": "Sistem Kontrol (PID, Instrumentasi, Logika Fuzzy)", "icon": "fas fa-sliders-h", "level": 80},
+        {"name": "Kerjasama Tim (TeamWork)", "icon": "fas fa-users", "level": 90}
+    ]
+}
